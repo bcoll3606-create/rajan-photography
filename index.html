@@ -3,346 +3,226 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Rajan Photography | Darbhanga</title>
-<meta name="description" content="Rajan Photography Darbhanga - Wedding, Pre-Wedding, Cinematic Photography and Films.">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<meta name="description" content="Rajan Photography, Darbhanga. Wedding, pre-wedding and cinematic photography. Book your special moments.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+:root {
+  --gold:#d6b36a;
+  --black:#090909;
+  --white:#f7f4ee;
+  --muted:#aaa39a;
 }
-
-body {
-  background: #090909;
-  color: white;
-  font-family: 'Poppins', sans-serif;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:var(--black);color:var(--white);
+ font-family:'Poppins',sans-serif;
 }
-
-header {
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #080808;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  border-bottom: 1px solid #b99755;
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1150px,90%);margin:auto}
+header{
+ position:fixed;top:0;left:0;width:100%;z-index:10;
+ background:rgba(8,8,8,.88);backdrop-filter:blur(12px);
+ border-bottom:1px solid #ffffff16;
 }
-
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  color: #d6b46b;
+.nav{height:76px;display:flex;align-items:center;
+ justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-size:25px;color:var(--gold)}
+.logo span{display:block;font:9px Poppins;letter-spacing:4px;color:white}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:12px;color:#ddd;transition:.3s}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;color:white;border:0;font-size:27px}
+.hero{
+ min-height:100vh;display:flex;align-items:center;text-align:center;
+ justify-content:center;position:relative;
+ background:linear-gradient(#0008,#0009),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover;
 }
-
-nav {
-  display: flex;
-  gap: 22px;
+.hero-content{padding:110px 20px 60px}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:11px}
+h1{font:clamp(45px,8vw,88px) 'Playfair Display',serif;
+ margin:22px 0;line-height:1.1}
+h1 span{color:var(--gold);font-style:italic}
+.hero p{color:#eee;font-size:14px;line-height:2}
+.btn{
+ display:inline-block;padding:14px 28px;margin:25px 8px 0;
+ background:var(--gold);color:#111;font-size:12px;
+ letter-spacing:1px;font-weight:600;transition:.3s;
 }
-
-nav a {
-  text-decoration: none;
-  color: white;
-  font-size: 13px;
+.btn:hover{background:white;transform:translateY(-3px)}
+.btn-outline{background:transparent;border:1px solid var(--gold);color:white}
+section{padding:100px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title small{color:var(--gold);letter-spacing:4px;font-size:10px}
+.section-title h2{font:clamp(34px,5vw,48px) 'Playfair Display',serif;margin:12px 0}
+.section-title p{color:var(--muted);font-size:13px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-img{height:500px}
+.about-img img{height:100%}
+.about-text h2{font:42px 'Playfair Display',serif;margin:15px 0}
+.about-text h2 span{color:var(--gold)}
+.about-text p{color:var(--muted);font-size:13px;line-height:2.1;margin:15px 0}
+.services{background:#111}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;overflow:hidden;height:390px;background:#222}
+.card img{height:100%;transition:.6s}
+.card:hover img{transform:scale(1.08);opacity:.65}
+.card-info{position:absolute;bottom:0;left:0;width:100%;
+ padding:35px 22px;background:linear-gradient(transparent,#000e)}
+.card-info small{color:var(--gold);letter-spacing:3px;font-size:10px}
+.card-info h3{font:27px 'Playfair Display',serif;margin-top:8px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery-grid img{height:290px;transition:.4s}
+.gallery-grid img:hover{transform:scale(1.025);filter:brightness(.8)}
+.quote{background:#15130f;text-align:center;padding:80px 20px}
+.quote h2{font:clamp(28px,5vw,46px) 'Playfair Display',serif}
+.quote p{color:var(--gold);margin-top:18px;letter-spacing:3px;font-size:11px}
+.contact{text-align:center}
+.contact p{color:var(--muted);font-size:13px;line-height:2}
+.contact-number{font:clamp(25px,5vw,38px) 'Playfair Display',serif;color:var(--gold);margin:22px 0}
+footer{border-top:1px solid #ffffff20;padding:30px 0;text-align:center}
+footer p{color:var(--muted);font-size:11px;line-height:2}
+footer strong{color:var(--gold)}
+.whatsapp{
+ position:fixed;right:22px;bottom:22px;z-index:20;
+ background:#20c86b;color:white;padding:14px 20px;
+ border-radius:50px;font-size:12px;font-weight:600;
+ box-shadow:0 5px 25px #0008;
 }
-
-nav a:hover {
-  color: #d6b46b;
-}
-
-.hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 30px;
-  background:
-  linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.75)),
-  url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800');
-  background-size: cover;
-  background-position: center;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  color: #e4c47f;
-  font-size: clamp(40px, 8vw, 75px);
-}
-
-.hero p {
-  letter-spacing: 3px;
-  margin: 20px 0 30px;
-  font-size: 14px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 14px 30px;
-  background: #d1ad64;
-  color: #111;
-  text-decoration: none;
-  font-weight: 600;
-  border-radius: 4px;
-  margin: 8px;
-}
-
-.btn:hover {
-  background: white;
-}
-
-section {
-  padding: 85px 8%;
-}
-
-.heading {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.heading h2 {
-  color: #d6b46b;
-  font-family: 'Playfair Display', serif;
-  font-size: 40px;
-}
-
-.heading p {
-  color: #aaa;
-  margin-top: 10px;
-}
-
-.about {
-  max-width: 850px;
-  text-align: center;
-  margin: auto;
-  color: #bbb;
-  line-height: 2;
-}
-
-.services {
-  background: #121212;
-}
-
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 22px;
-}
-
-.service {
-  background: #1b1b1b;
-  border: 1px solid #54442c;
-  padding: 40px 20px;
-  text-align: center;
-  transition: .3s;
-}
-
-.service:hover {
-  transform: translateY(-7px);
-  border-color: #d6b46b;
-}
-
-.service h3 {
-  color: #d6b46b;
-  font-family: 'Playfair Display',serif;
-  font-size: 24px;
-  margin-bottom: 15px;
-}
-
-.service p {
-  color: #aaa;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  height: 300px;
-  object-fit: cover;
-  border-radius: 5px;
-  transition: .3s;
-}
-
-.gallery-grid img:hover {
-  transform: scale(1.03);
-}
-
-.contact {
-  background: #121212;
-  text-align: center;
-}
-
-.contact p {
-  color: #bbb;
-  margin: 15px 0;
-}
-
-footer {
-  background: #070707;
-  text-align: center;
-  padding: 28px;
-  color: #999;
-  font-size: 12px;
-}
-
-.whatsapp {
-  position: fixed;
-  bottom: 22px;
-  right: 20px;
-  background: #25D366;
-  color: white;
-  padding: 14px 20px;
-  border-radius: 40px;
-  text-decoration: none;
-  font-weight: 600;
-  z-index: 20;
-}
-
-@media(max-width:768px) {
-  header {
-    flex-direction: column;
-    gap: 18px;
-  }
-
-  nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .service-grid,
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    min-height: 500px;
-  }
-
-  .gallery-grid img {
-    height: 320px;
-  }
+@media(max-width:700px){
+ .nav{height:66px}
+ nav{display:none;position:absolute;top:66px;left:0;width:100%;
+ background:#111;flex-direction:column;padding:25px}
+ nav.show{display:flex}
+ .menu{display:block}
+ section{padding:75px 0}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ .about-img{height:350px}
+ .cards{grid-template-columns:1fr}
+ .card{height:360px}
+ .gallery-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .gallery-grid img{height:190px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">Rajan Photography</div>
+ <div class="container nav">
+  <a href="#home" class="logo">RAJAN<span>PHOTOGRAPHY</span></a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
   <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#services">SERVICES</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
   </nav>
+ </div>
 </header>
 
+<main>
 <section class="hero" id="home">
-  <div>
-    <h1>Rajan Photography</h1>
-    <p>CAPTURING YOUR BEAUTIFUL MOMENTS</p>
-    <a href="#gallery" class="btn">Explore Gallery</a>
-    <a href="https://wa.me/917546804413?text=Hello%20Rajan%20Photography%2C%20I%20want%20to%20book%20a%20photoshoot."
-       class="btn">Book Now</a>
-  </div>
+ <div class="hero-content">
+  <div class="eyebrow">CAPTURING LOVE • CREATING MEMORIES</div>
+  <h1>Every Picture<br> Tells a <span>Story.</span></h1>
+  <p>Wedding • Pre-Wedding • Cinematic Films<br>
+  Making your beautiful moments unforgettable.</p>
+  <a class="btn" href="#gallery">EXPLORE OUR WORK</a>
+  <a class="btn btn-outline" href="#contact">BOOK YOUR DATE</a>
+ </div>
 </section>
 
 <section id="about">
-  <div class="heading">
-    <h2>Our Story</h2>
-    <p>Every picture tells a beautiful story.</p>
+ <div class="container about-grid">
+  <div class="about-img">
+   <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=85" alt="Professional photography">
   </div>
-  <div class="about">
-    Welcome to Rajan Photography, Darbhanga, Bihar.
-    We capture your precious moments with creativity,
-    passion and cinematic storytelling.
-    From beautiful weddings to romantic pre-wedding shoots,
-    we turn your memories into timeless photographs and films.
+  <div class="about-text">
+   <div class="eyebrow">WELCOME TO RAJAN PHOTOGRAPHY</div>
+   <h2>We Capture <span>Your Emotions.</span></h2>
+   <p>Every celebration has a story, and every moment deserves to be remembered. At Rajan Photography, we turn your precious moments into beautiful memories.</p>
+   <p>From wedding celebrations to pre-wedding stories and cinematic films, we believe in capturing moments that last forever.</p>
+   <a href="#contact" class="btn">LET'S CONNECT</a>
   </div>
+ </div>
 </section>
 
 <section class="services" id="services">
-  <div class="heading">
-    <h2>Our Services</h2>
-    <p>Professional photography for every special moment.</p>
+ <div class="container">
+  <div class="section-title">
+   <small>WHAT WE DO</small>
+   <h2>Our Services</h2>
+   <p>Beautiful stories, captured with passion.</p>
   </div>
-
-  <div class="service-grid">
-    <div class="service">
-      <h3>Wedding Photography</h3>
-      <p>Beautiful memories of your special day.</p>
-    </div>
-
-    <div class="service">
-      <h3>Pre-Wedding</h3>
-      <p>Creative and romantic couple photoshoots.</p>
-    </div>
-
-    <div class="service">
-      <h3>Cinematic Films</h3>
-      <p>Beautiful cinematic videos and storytelling.</p>
-    </div>
+  <div class="cards">
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=850&q=85" alt="Wedding photography">
+    <div class="card-info"><small>01 / CELEBRATIONS</small><h3>Wedding Photography</h3></div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=850&q=85" alt="Pre wedding photography">
+    <div class="card-info"><small>02 / LOVE STORIES</small><h3>Pre-Wedding</h3></div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=850&q=85" alt="Cinematic photography">
+    <div class="card-info"><small>03 / FILM MAKING</small><h3>Cinematic Films</h3></div>
+   </article>
   </div>
+ </div>
 </section>
 
 <section id="gallery">
-  <div class="heading">
-    <h2>Our Gallery</h2>
-    <p>A glimpse into our photography world.</p>
+ <div class="container">
+  <div class="section-title">
+   <small>OUR PORTFOLIO</small>
+   <h2>Moments & Memories</h2>
+   <p>A glimpse into our world of photography.</p>
   </div>
-
   <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding photography">
-    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Wedding couple">
-    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Wedding moments">
-    <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Wedding celebration">
-    <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=700" alt="Couple photography">
-    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700" alt="Wedding decoration">
+   <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=85" alt="Wedding moment">
+   <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85" alt="Wedding celebration">
+   <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=700&q=85" alt="Wedding details">
+   <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=700&q=85" alt="Couple photography">
+   <img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?auto=format&fit=crop&w=700&q=85" alt="Wedding photography">
+   <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=700&q=85" alt="Wedding memories">
   </div>
+ </div>
+</section>
+
+<section class="quote">
+ <h2>"Some moments are priceless.<br>Let us make them timeless."</h2>
+ <p>RAJAN PHOTOGRAPHY • DARBHANGA</p>
 </section>
 
 <section class="contact" id="contact">
-  <div class="heading">
-    <h2>Let's Create Memories</h2>
-    <p>Make your special moments unforgettable.</p>
+ <div class="container">
+  <div class="section-title">
+   <small>LET'S CREATE MEMORIES</small>
+   <h2>Book Your Special Day</h2>
+   <p>Have a wedding or special event coming up?<br>Let's talk about your story.</p>
   </div>
-
-  <p><strong>Rajan Photography</strong></p>
-  <p>Darbhanga, Bihar, India</p>
-  <p>WhatsApp: +91 7546804413</p>
-
-  <a class="btn"
-     href="https://wa.me/917546804413?text=Hello%20Rajan%20Photography%2C%20I%20want%20to%20know%20about%20your%20packages."
-     target="_blank">
-     Contact on WhatsApp
-  </a>
+  <div class="contact-number">+91 75468 04413</div>
+  <p>Based in Darbhanga, Bihar</p>
+  <a class="btn" href="https://wa.me/917546804413?text=Hello%20Rajan%20Photography%2C%20I%20want%20to%20know%20about%20your%20photography%20services.">BOOK ON WHATSAPP</a>
+  <a class="btn btn-outline" href="tel:+917546804413">CALL NOW</a>
+ </div>
 </section>
+</main>
 
 <footer>
-  © 2026 Rajan Photography | Darbhanga, Bihar
-  <br><br>
-  All Rights Reserved.
+ <div class="container">
+  <div class="logo">RAJAN PHOTOGRAPHY</div>
+  <p>Wedding • Pre-Wedding • Cinematic Films</p>
+  <p>Darbhanga, Bihar</p>
+  <p>© 2026 <strong>Rajan Photography</strong>. All Rights Reserved.</p>
+ </div>
 </footer>
 
-<a class="whatsapp"
-   href="https://wa.me/917546804413"
-   target="_blank">
-   WhatsApp
-</a>
+<a class="whatsapp" href="https://wa.me/917546804413?text=Hello%20Rajan%20Photography">WhatsApp Booking</a>
 
 </body>
 </html>
